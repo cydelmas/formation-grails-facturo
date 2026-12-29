@@ -2,7 +2,6 @@
 
 | | |
 | --- | --- |
-| Partie | **SANS IA** |
 | Branche | `<login>/ex02-saisie-fournisseur` (depuis `etu-<login>`, ex01 fusionné) |
 | Durée indicative | 4 h |
 | Notions | O2, S1, S4, C2, C3, G2, G3 |

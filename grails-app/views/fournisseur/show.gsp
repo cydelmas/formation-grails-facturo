@@ -5,6 +5,16 @@
 </head>
 <body>
 <h1>${fournisseur.raisonSociale} <small class="text-muted">${fournisseur.code}</small></h1>
+<p>
+    <g:link class="btn btn-secondary" action="edit" id="${fournisseur.id}"><g:message code="bouton.modifier"/></g:link>
+    <g:if test="${fournisseur.actif}">
+        <g:form action="desactiver" class="d-inline">
+            <g:hiddenField name="fournisseurId" value="${fournisseur.id}"/>
+            <g:textField name="motif" placeholder="${message(code: 'fournisseur.motif.placeholder')}"/>
+            <g:submitButton class="btn btn-warning" name="desactiver" value="${message(code: 'fournisseur.desactiver')}"/>
+        </g:form>
+    </g:if>
+</p>
 <dl class="row">
     <dt class="col-sm-3"><g:message code="fournisseur.siret"/></dt>
     <dd class="col-sm-9">${fournisseur.siret}</dd>
