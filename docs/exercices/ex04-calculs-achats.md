@@ -2,8 +2,6 @@
 
 | | |
 | --- | --- |
-| Partie | **SANS IA** |
-| Branche | `<login>/ex04-calculs-achats` |
 | Durée indicative | 4 h |
 | Notions | B1, B2, O1, O4 |
 | Modèle dans le cours | séances 5.1, 5.2, 5.3 ; `f_montant_ligne_*`, `v_facture_totaux`, `FactureTotaux`, `test_01_routines_ventes.sql` |
@@ -30,10 +28,6 @@ Les acheteurs veulent voir les montants HT, TVA et TTC de chaque ligne et de cha
 - [ ] Toute tentative d'écriture sur `CommandeTotaux` lève une exception explicite.
 - [ ] `./outils/reinit-db.sh` puis `./outils/tests-sql.sh` passent.
 - [ ] Aucun calcul de montant en Groovy, ni dans les GSP (l'affichage formate, il ne calcule pas).
-
-## Git
-
-Au moins 5 commits ; le SQL et ses tests dans des commits distincts du code Grails.
 
 ## Pour aller plus loin
 

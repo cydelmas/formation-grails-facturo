@@ -3,8 +3,9 @@
 <body>
 <h1>Commande ${commande.numero ?: '#' + commande.id} — ${commande.statut}</h1>
 <p>Fournisseur : ${commande.fournisseur.raisonSociale} · Date : <g:formatDate date="${commande.dateCommande}" format="dd/MM/yyyy"/></p>
-<table class="table table-sm"><thead><tr><th>Référence</th><th>Produit</th><th>Qté</th><th>Prix achat HT</th><th></th></tr></thead>
+<table class="table table-sm"><thead><tr><th>Référence</th><th>Produit</th><th>Qté</th><th>Prix achat HT</th><th>Montant HT</th><th>Montant TTC</th><th></th></tr></thead>
 <tbody><g:render template="ligne" collection="${commande.lignes}" var="ligne" model="[modifiable: commande.modifiable]"/></tbody></table>
+<p class="text-right">Total HT : <fac:montant valeur="${totaux.totalHt}"/> · TVA : <fac:montant valeur="${totaux.totalTva}"/> · Total TTC : <fac:montant valeur="${totaux.totalTtc}"/></p>
 <g:if test="${commande.modifiable}">
 <g:form action="ajouterLigne" id="${commande.id}" class="form-inline mb-3">
 <g:select class="form-control mr-2" name="produitId" from="${produits}" optionKey="id" optionValue="${{ it.libelle }}"/>

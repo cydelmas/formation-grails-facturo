@@ -7,7 +7,7 @@ class CommandeAchatService {
 
     @Transactional(readOnly = true)
     List<CommandeAchat> lister() {
-        CommandeAchat.list(sort: 'dateCommande', order: 'desc')
+        CommandeTotaux.list(sort: 'dateCommande', order: 'desc')
     }
 
     CommandeAchat creerBrouillon(Long fournisseurId) {
@@ -62,6 +62,11 @@ class CommandeAchatService {
     @Transactional(readOnly = true)
     CommandeAchat detail(Long id) {
         CommandeAchat.findById(id, [fetch: [lignes: 'join', fournisseur: 'join']])
+    }
+
+    @Transactional(readOnly = true)
+    CommandeTotaux totaux(Long id) {
+        CommandeTotaux.get(id)
     }
 
     @Transactional(readOnly = true)

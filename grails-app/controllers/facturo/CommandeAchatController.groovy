@@ -35,7 +35,7 @@ class CommandeAchatController {
             render status: NOT_FOUND, view: '/notFound'
             return
         }
-        [commande: commande, produits: commande.modifiable ? commandeAchatService.produitsDuFournisseur(id) : []]
+        [commande: commande, totaux: commandeAchatService.totaux(id), produits: commande.modifiable ? commandeAchatService.produitsDuFournisseur(id) : []]
     }
 
     def ajouterLigne(Long id, Long produitId, Integer quantite, BigDecimal prixAchatHt) {
