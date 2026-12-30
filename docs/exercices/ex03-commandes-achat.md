@@ -2,8 +2,6 @@
 
 | | |
 | --- | --- |
-| Partie | **SANS IA** |
-| Branche | `<login>/ex03-commandes-achat` |
 | Durée indicative | 5 h |
 | Notions | O3, S2, S3, S4, G3, C3 |
 | Modèle dans le cours | module 3 ; `Facture`, `LigneFacture`, `FactureService`, `facture/_ligne.gsp` |
